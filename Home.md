@@ -9,4 +9,6 @@ Formats réglementaires :
 
 * [Données des subventions publiques](https://github.com/etalab/format-subventions)
 
-* Données essentielles de la commande publique
+* [Commande publique : Données essentielles](https://github.com/etalab/format-commande-publique)
+
+* [Commande publique : Recensement des profils d'acheteurs](https://doc.data.gouv.fr/faq/comment-remplir-les-obligations-l%C3%A9gales-de-d%C3%A9claration-des-profils-d-acheteur.html)
