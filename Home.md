@@ -7,6 +7,6 @@ Formats réglementaires :
     * Jeux de données : [Liste sur data.gouv.fr](https://www.data.gouv.fr/fr/search/?q=IRVE)
     * Consolidation : [Consolidation manuelle](https://www.data.gouv.fr/fr/datasets/5448d3e0c751df01f85d0572)
 
-* Données des subventions publiques
+* [Données des subventions publiques](https://github.com/etalab/format-subventions)
 
 * Données essentielles de la commande publique
