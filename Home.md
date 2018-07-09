@@ -1,4 +1,4 @@
-Formats réglementaires : 
+## Formats réglementaires
 
 * Infrastructures de recharge pour véhicules électriques
     * Définition : [Décret n° 2017-26 du 12 janvier 2017 - Article 2](https://www.legifrance.gouv.fr/eli/decret/2017/1/12/DEVR1603472D/jo/article_2)
@@ -13,7 +13,7 @@ Formats réglementaires :
 
 * [Commande publique : Recensement des profils d'acheteurs](https://doc.data.gouv.fr/faq/comment-remplir-les-obligations-l%C3%A9gales-de-d%C3%A9claration-des-profils-d-acheteur.html)
 
-Jeux de données sans format réglementaire
+## Jeux de données sans format réglementaire
 
 * Défibrilateurs cardiaques
    * [discussion sur team open data](https://teamopendata.org/t/loi-defibrillateur-cardiaque/658)
