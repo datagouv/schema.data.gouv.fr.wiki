@@ -12,3 +12,9 @@ Formats réglementaires :
 * [Commande publique : Données essentielles](https://github.com/etalab/format-commande-publique)
 
 * [Commande publique : Recensement des profils d'acheteurs](https://doc.data.gouv.fr/faq/comment-remplir-les-obligations-l%C3%A9gales-de-d%C3%A9claration-des-profils-d-acheteur.html)
+
+Jeux de données sans format réglementaire
+
+* Défibrilateurs cardiaques
+   * [discussion sur team open data](https://teamopendata.org/t/loi-defibrillateur-cardiaque/658)
+   * [discussion sur le forum étalab](https://forum.etalab.gouv.fr/t/specification-pour-les-donnees-sur-les-defibrillateurs/4121)
